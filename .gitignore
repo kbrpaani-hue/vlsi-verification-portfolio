@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules/
+
+# Generated simulation output
+*.vcd
+*.fst
+*.vvp
+*.lxt
+*.lxt2
+*.vzt
+*.ghw
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db

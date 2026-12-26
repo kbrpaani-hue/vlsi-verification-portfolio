@@ -1,0 +1,15 @@
+{
+  "name": "vlsi-verification-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "VLSI design-verification learning portfolio: RTL + self-checking testbenches simulated locally with Icarus Verilog (WASM).",
+  "scripts": {
+    "sim": "node sim.mjs",
+    "sim:01": "node sim.mjs projects/01-half-adder",
+    "sim:01:wave": "node sim.mjs projects/01-half-adder --wave"
+  },
+  "dependencies": {
+    "iverilog-wasm": "^12.0.0-rc.1"
+  }
+}
